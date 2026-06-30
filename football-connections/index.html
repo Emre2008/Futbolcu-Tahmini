@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Futbolcu Tahmini</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="header">
+    <div class="logo">⚽ Futbolcu Tahmini</div>
+    <div class="score">Score: <span id="score">0</span></div>
+  </div>
+
+  <div class="game">
+
+    <div class="clubs">
+      <div class="club-box" id="clubA">-</div>
+      <div class="club-box">VS</div>
+      <div class="club-box" id="clubB">-</div>
+    </div>
+
+    <input id="guess" placeholder="Oyuncu ismini yaz...">
+    <button onclick="check()">Tahmin Et</button>
+
+    <div class="result" id="result"></div>
+
+    <div class="reveal" id="reveal" style="display:none;">
+      <h3>❌ Doğru cevap:</h3>
+      <ul id="list"></ul>
+    </div>
+
+    <button onclick="newGame()">Yeni Soru</button>
+
+    <!-- 🔥 SENİN İMZA -->
+    <div class="credit">Made By Emre E</div>
+
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
